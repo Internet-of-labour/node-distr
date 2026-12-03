@@ -89,7 +89,7 @@
   {"err": 405, "msg": "命令执行失败"},
   {"err": 406, "msg": "给定的 valueBase 不正确 "},
   {"err": 407, "msg": "访问媒体存储"},
-  {"err": 500, "msg": "iol-connector：“Horse”未获取", "note": "500-599: iol-connector errors"},
+  {"err": 500, "msg": "iol-connector：无法连接到 iol 网络。正在重新连接...", "cmd": "noCache", "params": {"spcMsg": "目前正在对 iol 节点网络基础设施进行专项优化维护。请稍后再试，并在官方 DDN 频道关注最新动态。详细公告请参阅 <a href=\"https://t.me/ddnpublic/1/832\" target=\"_blank\">https://t.me/ddnpublic/1/832</a>"}},
   {"err": 501, "msg": "主题订阅失败"},
   {"err": 502, "msg": "发送失败"},
   {"err": 503, "msg": "此功能需要在设备上安装 {{appName}} iol 应用，但目前未安装。请安装后重试"},

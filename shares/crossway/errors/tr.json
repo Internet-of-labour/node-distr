@@ -334,10 +334,13 @@
   },
   {"err": 407, "msg": "Medya depolama alanına erişim"},
   {
-    "err": 500,
-    "msg": "iol-Connector: 'At' elde edilmez",
-    "note": "500-599: iol-connector errors"
-  },
+  "err": 500,
+  "msg": "iol-connector: iol ağına bağlanılamadı. Yeniden bağlanılıyor...",
+  "cmd": "noCache",
+  "params": {
+    "spcMsg": "Şu anda iol Düğümleri ağ altyapısını iyileştirmeye yönelik özel çalışmalar yürütülüyor. Lütfen daha sonra tekrar deneyin ve resmi DDN kanallarındaki haberleri takip edin. Ayrıntılı duyuru <a href=\"https://t.me/ddnpublic/1/832\" target=\"_blank\">https://t.me/ddnpublic/1/832</a> adresinde mevcuttur"
+  }
+},
   {
     "err": 501,
     "msg": "Konu Aboneliği Başarısız"

@@ -89,7 +89,14 @@
   {"err": 405, "msg": "Arahan telah gagal"},
   {"err": 406, "msg": "valueBase yang diberikan tidak betul "},
   {"err": 407, "msg": "Akses ke storan media"},
-  {"err": 500, "msg": "iol-connector: 'Horse' tidak diperoleh", "note": "500-599: iol-connector errors"},
+  {
+    "err": 500,
+    "msg": "iol-connector: gagal menyambung ke rangkaian iol. Sedang menyambung semula...",
+    "cmd": "noCache",
+    "params": {
+      "spcMsg": "Kerja khas peningkatan infrastruktur rangkaian Nod iol sedang dijalankan sekarang. Sila cuba lagi kemudian dan ikuti berita di saluran rasmi DDN. Pengumuman terperinci boleh didapati di <a href=\"https://t.me/ddnpublic/1/832\" target=\"_blank\">https://t.me/ddnpublic/1/832</a>"
+    }
+  },
   {"err": 501, "msg": "Kegagalan langganan topik"},
   {"err": 502, "msg": "Kegagalan penghantaran"},
   {"err": 503, "msg": "Aplikasi iol {{appName}} diperlukan dalam peranti untuk ciri ini tetapi ia tidak dipasang. Sila pasang dan cuba lagi"},
